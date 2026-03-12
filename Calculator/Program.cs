@@ -21,7 +21,7 @@ public class Calculator
 
             Console.Write("Введите операцию (+ - * /): ");
             string? op = Console.ReadLine();
-	    if (op == null)
+            if (op == null)
                 break;
 
             while (b == 0 && op == "/")
